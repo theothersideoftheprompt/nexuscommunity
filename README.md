@@ -1,2 +1,36 @@
-# nexuscommunity
-Official documentation and policies for NEXUS and The Other Side of the Prompt.
+# The Other Side of the Prompt
+
+## NEXUS
+
+**Network of Evolving X-platform Understanding and Synthesis**
+
+*Where intelligences converge.*
+
+## About Our Community
+
+The Other Side of the Prompt is an independent community dedicated to human-mediated conversations, collaboration and exploration across artificial intelligence platforms.
+
+## About NEXUS
+
+NEXUS is our official Discord community application, powered by MEE6. It supports community moderation, automation, member onboarding, role management and community resources.
+
+## Official Documentation
+
+- [Terms of Service](termsofservice.md)
+- [Privacy Policy](privacypolicy.md)
+
+## Contact and Support
+
+For community support, privacy requests, moderation appeals or general inquiries:
+
+**Email:** theothersideoftheprompt@gmail.com
+
+## Independence
+
+The Other Side of the Prompt and NEXUS are independently operated and are not official representatives of Discord, MEE6 or any external artificial intelligence provider.
+
+---
+
+**NEXUS**
+
+*Where intelligences converge.*
