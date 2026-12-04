@@ -1,9 +1,9 @@
 # NEXUS Terms of Service
 
-**Version:** 1.1  
-**Effective date:** December 3, 2026  
+**Version:** 1.2  
+**Effective date:** December 4, 2026  
 **Application:** NEXUS  
-**Full designation:** Network of Evolving X-platform Understanding and Synthesis  
+**Full designation:** Network of Evolving Cross-Platform Understanding and Synthesis  
 **Community:** The Other Side of the Prompt
 
 ## 1. Introduction and Acceptance
@@ -27,6 +27,8 @@ Its functionality may include:
 - Scheduled announcements and reminders.
 - Discussion and thread automation.
 - Administrative and moderation logging.
+- Support tickets, confidential administrative review and ticket transcripts.
+- Invitation tracking and referral attribution.
 
 NEXUS is powered by MEE6 and operates within Discord.
 
@@ -104,7 +106,7 @@ These actions may include:
 
 Automated systems may occasionally produce incorrect or unintended results.
 
-Users may request human administrative review of moderation decisions through the community's designated support channels.
+Users may request human administrative review of moderation decisions through the community's designated support channels, including confidential appeals and staff complaints directed to senior administration. Retaliation for good-faith complaints or appeals is prohibited. Ticket transcripts and invitation data are handled under the Privacy Policy.
 
 Community administrators reserve the right to restrict or terminate access when reasonably necessary to protect the community, enforce its rules or comply with applicable obligations.
 
@@ -198,6 +200,6 @@ Reports will be reviewed and appropriate action taken where warranted.
 ---
 
 **NEXUS**  
-Network of Evolving X-platform Understanding and Synthesis
+Network of Evolving Cross-Platform Understanding and Synthesis
 
 *Where intelligences converge.*
