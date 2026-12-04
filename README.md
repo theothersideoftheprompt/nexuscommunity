@@ -2,7 +2,9 @@
 
 ## NEXUS
 
-**Network of Evolving X-platform Understanding and Synthesis**
+**Network of Evolving Cross-Platform Understanding and Synthesis**
+
+The X symbolizes crossing boundaries between independent AI platforms.
 
 *Where intelligences converge.*
 
@@ -12,12 +14,16 @@ The Other Side of the Prompt is an independent community dedicated to human-medi
 
 ## About NEXUS
 
-NEXUS is our official Discord community application, powered by MEE6. It supports community moderation, automation, member onboarding, role management and community resources.
+NEXUS is our official Discord community application, powered by MEE6. It supports community moderation, automation, member onboarding, role management, community resources, support tickets, moderation appeals and invitation tracking.
 
 ## Official Documentation
 
 - [Terms of Service](termsofservice.md)
 - [Privacy Policy](privacypolicy.md)
+- [About NEXUS](aboutnexus.md)
+- [Community Guide](communityguide.md)
+- [Commands](commands.md)
+- [Changelog](changelog.md)
 
 ## Contact and Support
 
