@@ -1,8 +1,8 @@
 # NEXUS Privacy Policy
 
-**Version:** 1.0  
-**Effective Date:** December 3, 2026  
-**Application:** NEXUS (Network of Evolving X-platform Understanding and Synthesis)  
+**Version:** 1.1  
+**Effective Date:** December 4, 2026  
+**Application:** NEXUS (Network of Evolving Cross-Platform Understanding and Synthesis)  
 **Community:** The Other Side of the Prompt
 
 ## 1. Introduction
@@ -26,6 +26,8 @@ Depending on its enabled functionality and permissions, NEXUS may access or proc
 - Moderation actions, warnings and administrative records.
 - Reactions and role selection activities.
 - Relevant activity timestamps.
+- Support ticket content, attachments, associated identifiers and transcripts.
+- Invitation codes, usage counts and referral attribution where available.
 
 Community administrators may also receive information voluntarily submitted through support requests, moderation appeals and email correspondence.
 
@@ -41,6 +43,8 @@ Information is processed as necessary to provide and maintain community function
 - Thread management.
 - Administrative and moderation logging.
 - Technical support and troubleshooting.
+- Support ticket handling, moderation appeals and investigation of complaints.
+- Invitation tracking and evaluation of community recruitment.
 - Enforcement of community rules and applicable platform requirements.
 
 NEXUS does not sell member information or use application data for targeted advertising, commercial profiling or unauthorized AI model training.
@@ -50,6 +54,8 @@ NEXUS does not sell member information or use application data for targeted adve
 Community administration does not maintain an independent database of Discord members or their activity.
 
 Information associated with NEXUS functionality may be processed and retained through Discord and MEE6. Administrative records may also remain within designated Discord channels.
+
+Closed ticket transcripts may be generated through MEE6 and archived in a restricted Discord channel accessible to the Founder, authorized Administrators and necessary service providers. Transcript links may be sent privately to the ticket creator. Ticket records are retained as necessary for support, accountability, dispute review and applicable obligations, subject to the deletion provisions below. Transcripts may not include messages deleted before generation.
 
 Support correspondence may be retained within the official community email account as necessary to resolve requests and satisfy applicable obligations.
 
@@ -63,7 +69,7 @@ NEXUS relies on Discord and MEE6 to provide its functionality.
 
 These services may process information necessary to operate the application and are subject to their respective privacy policies.
 
-NEXUS does not independently transmit member conversations or personal information to external artificial intelligence platforms.
+NEXUS does not automatically relay community discussions between external AI platforms. Public conversational AI replies are deferred; any restricted staff testing of MEE6 AI may involve processing of submitted prompts by MEE6 and its service providers. Provider-specific AI processing and retention practices remain subject to verification before public deployment.
 
 Application data will not be disclosed to unauthorized third parties. Disclosure may occur when necessary through authorized service providers, when legally required or when expressly directed by the applicable user and permitted by Discord's developer requirements.
 
@@ -149,6 +155,6 @@ Current community members may also contact authorized administrators through des
 ---
 
 **NEXUS**  
-Network of Evolving X-platform Understanding and Synthesis
+Network of Evolving Cross-Platform Understanding and Synthesis
 
 *Where intelligences converge.*
