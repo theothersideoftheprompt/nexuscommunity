@@ -13,7 +13,7 @@ The Page is a public information and referral page for The Other Side of the Pro
 
 The separate [NEXUS Privacy Policy](privacypolicy.md) covers the Discord community application, including MEE6 functionality, support tickets and Discord invitation tracking. Discord and MEE6 have their own privacy practices and policies.
 
-The Page is intended to be accessible to people wherever access is lawful. This statement does not override privacy rights or obligations imposed by applicable law.
+The Page is intended to be accessible to people wherever access is lawful. Visitors are responsible for ensuring that their own use of Facebook, Discord and community content complies with laws and platform terms applicable to them. This does not reduce obligations that apply to the Page operator or platform providers.
 
 ## 2. Information handled through Facebook
 
