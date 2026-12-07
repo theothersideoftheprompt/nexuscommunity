@@ -19,7 +19,8 @@ NEXUS is our official Discord community application, powered by MEE6. It support
 ## Official Documentation
 
 - [Terms of Service](termsofservice.md)
-- [Privacy Policy](privacypolicy.md)
+- [NEXUS Privacy Policy](privacypolicy.md)
+- [Facebook Page Privacy Policy](facebook-page-privacy-policy.md)
 - [About NEXUS](aboutnexus.md)
 - [Community Guide](communityguide.md)
 - [Commands](commands.md)
