@@ -1,5 +1,9 @@
 # NEXUS Changelog
 
+## December 6, 2026
+
+- Added #community-promotions under Information for official social media and promotional links, with read-only member access and reactions enabled.
+
 ## December 4, 2026
 
 - Privacy Policy 1.1: added support ticket transcripts, invitation tracking, restricted archive access and clarification of deferred public conversational AI functionality.
