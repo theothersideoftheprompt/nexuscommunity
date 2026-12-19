@@ -28,9 +28,11 @@ Version 0.4.1 serves the wheel, scripts and artwork only after the access check.
 
 Choose End access (End test in 0.4.0) or clear this site's cookies to remove the local result. A new check requests current role information. Role changes or revoking authorization may leave an existing result valid until it expires. Remove Alt-Picker in Discord's User Settings under Authorized Apps to revoke its authorization. Closing the test does not revoke authorization at Discord.
 
-## Server beta 0.5.0
+## Server beta 0.5 series
 
 The same five-minute access cookie, local picker storage and server checks apply to the private server beta. Each server has a separate local picker record. We use Discord membership information for the server you select. Player and manager checks request guilds.members.read. Owner setup requests the guilds permission, which provides basic information about your Discord servers including their IDs, names and ownership flags. We use it to verify ownership of the selected server and discard the response after the request.
+
+For player launches in version 0.5.2, the app first asks Discord to reuse an existing authorization without displaying another consent prompt. Discord may still require sign-in or consent. Every successful launch retrieves current membership information and checks roles. We do not retain Discord tokens for later reuse. Owner and manager checks remain explicit.
 
 When you confirm a settings change, we keep the server ID, selected role IDs, available game versions, revision number, time of the latest change and whether it came from an owner or manager in Cloudflare D1. We keep current settings for the duration of the server beta or until replaced or deleted. We do not store a membership list or names of administrators. Server owners can edit these settings or request deletion by email. Please contact us if you remove the integration and want settings erased. Removing the app in Discord does not delete its stored settings automatically.
 
