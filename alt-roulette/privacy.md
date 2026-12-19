@@ -1,6 +1,6 @@
 # Alt Roulette Privacy Policy
 
-The Other Side of the Prompt · Effective December 19, 2026 · Player build 0.3.0 and private access tests 0.4.0 and 0.4.1
+The Other Side of the Prompt · Effective December 19, 2026 · Player build 0.3.0 and private access tests 0.4.0, 0.4.1 and 0.5.0
 
 ## Your settings and cards
 
@@ -27,6 +27,14 @@ The check runs on ChatGPT Sites using Cloudflare Workers. It uses your site-spec
 Version 0.4.1 serves the wheel, scripts and artwork only after the access check. While the wheel is open, it checks the signed cookie with this site every 30 seconds and when you return to the tab. This does not request your Discord profile again. As in 0.3.0, artwork requests may indicate a group of possible results. The private test uses a separate site address, so browser settings and picks do not transfer between versions. A new check is required after five minutes. Save cards before then as unsaved card details are lost on navigation.
 
 Choose End access (End test in 0.4.0) or clear this site's cookies to remove the local result. A new check requests current role information. Role changes or revoking authorization may leave an existing result valid until it expires. Remove Alt-Picker in Discord's User Settings under Authorized Apps to revoke its authorization. Closing the test does not revoke authorization at Discord.
+
+## Server beta 0.5.0
+
+The same five-minute access cookie, local picker storage and server checks apply to the private server beta. Each server has a separate local picker record. We use Discord membership information for the server you select. Player and manager checks request guilds.members.read. Owner setup requests the guilds permission, which provides basic information about your Discord servers including their IDs, names and ownership flags. We use it to verify ownership of the selected server and discard the response after the request.
+
+When you confirm a settings change, we keep the server ID, selected role IDs, available game versions, revision number, time of the latest change and whether it came from an owner or manager in Cloudflare D1. We keep current settings for the duration of the server beta or until replaced or deleted. We do not store a membership list or names of administrators. Server owners can edit these settings or request deletion by email. Please contact us if you remove the integration and want settings erased. Removing the app in Discord does not delete its stored settings automatically.
+
+The separate commands service receives Discord-signed interactions, which can include user, role, channel, server and command details. It uses the application, server and command information to return a private link to the person invoking a command. It does not store interaction bodies in an application database or application logs. The receiver is publicly reachable, but does not serve the wheel or change settings. Service providers can process technical requests as described above.
 
 ## Questions, corrections and deletion
 
