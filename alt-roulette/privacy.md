@@ -52,6 +52,10 @@ The worker requests guilds.members.read and tries to reuse prior consent where D
 
 Saved selections, unlocks and accepted picks stay in this site's local browser storage. Names and guild names entered for cards are not submitted to the server. Reset picks removes browser history; separate site addresses have separate saved picks. The hosting and log caveats above still apply. No new advertising, analytics, or cross-device history is introduced by this beta.
 
+## Community browser beta 0.6.3 (December 19, 2026)
+
+The renamed Alt Roulette Beta expands membership-only access to two approved Discord servers (Eternal Dawn and one additional approved community). A screened member of either server is eligible regardless of role. The application checks the approved servers' current-member endpoints until it can confirm eligible membership; if neither qualifies, access is denied or paused if a check is unavailable. The 30-minute active-play renewal, 12-hour upper session limit, encrypted browser-session cookie, local-only picks and other data-handling practices described for 0.6.2 remain unchanged. Membership in both servers is not required. The new site address has separate browser-local storage; previous picks are not automatically transferred. No new Discord scopes, bot installation, server-side player storage, advertising or analytics are introduced.
+
 ## Questions, corrections and deletion
 
 Email [theothersideoftheprompt@gmail.com](mailto:theothersideoftheprompt@gmail.com) with “Alt Roulette privacy” in the subject to ask about your data or request access, correction or deletion. Include only enough information to locate your request. Never send passwords, authorization codes or tokens. We may need to verify that the request is yours. We use your email address and message to respond and keep correspondence only as needed to resolve the issue or meet legal obligations. Email providers process these messages. We may disclose information if legally required.
