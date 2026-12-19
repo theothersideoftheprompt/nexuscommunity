@@ -38,6 +38,12 @@ When you confirm a settings change, we keep the server ID, selected role IDs, av
 
 The separate commands service receives Discord-signed interactions, which can include user, role, channel, server and command details. It uses the application, server and command information to return a private link to the person invoking a command. It does not store interaction bodies in an application database or application logs. The receiver is publicly reachable, but does not serve the wheel or change settings. Service providers can process technical requests as described above.
 
+## Private multi-server pilot 0.6.0
+
+The same access and local storage practices apply. Each pilot server has independent settings and access starts disabled until its owner chooses roles. The Discord command receiver accepts only signed requests for approved test servers.
+
+A native Discord role selector sends chosen role IDs and names to the receiver. It encrypts the proposed change into a short-lived link (five minutes). When an invited user opens that link, the private site temporarily records the proposal, including the site-specific account identifier, server ID, action, selected role IDs and names, and expiry. Discord authorization and a separate review and save are required before settings change. Successful saves delete the proposal; expired proposals cannot be used and are cleaned up on later proposal requests. Saved role labels may accompany current server settings. No Discord membership list, chat history, or credentials are retained. The same settings-deletion contact applies.
+
 ## Questions, corrections and deletion
 
 Email [theothersideoftheprompt@gmail.com](mailto:theothersideoftheprompt@gmail.com) with “Alt Roulette privacy” in the subject to ask about your data or request access, correction or deletion. Include only enough information to locate your request. Never send passwords, authorization codes or tokens. We may need to verify that the request is yours. We use your email address and message to respond and keep correspondence only as needed to resolve the issue or meet legal obligations. Email providers process these messages. We may disclose information if legally required.
