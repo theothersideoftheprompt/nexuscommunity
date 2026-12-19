@@ -1,6 +1,6 @@
 # Alt Roulette Privacy Policy
 
-The Other Side of the Prompt · Effective December 19, 2026 · Player build 0.3.0
+The Other Side of the Prompt · Effective December 19, 2026 · Player build 0.3.0 and private access test 0.4.0
 
 ## Your settings and cards
 
@@ -12,7 +12,7 @@ Questionnaire answers, character names and guild names are held in page memory. 
 
 ## Hosting and sharing
 
-The picker sets no cookies and includes no advertising or analytics. It requests artwork sheets from the host. An image request can indicate a group of possible results. The picker does not submit your exact pick, questionnaire answers, names or guild details to a server. It does not read game files or ask for a game account.
+The 0.3.0 picker sets no cookies and includes no advertising or analytics. It requests artwork sheets from the host. An image request can indicate a group of possible results. The picker does not submit your exact pick, questionnaire answers, names or guild details to a server. It does not read game files or ask for a game account.
 
 The hosted page is delivered through ChatGPT Sites. The host may use cookies and process connection information such as IP addresses, browser details and request logs. See [OpenAI’s privacy policy](https://openai.com/policies/privacy-policy/). Resetting picks does not clear host logs. Links open external services with their own privacy practices.
 
@@ -20,9 +20,11 @@ The hosted page is delivered through ChatGPT Sites. The host may use cookies and
 
 ## Discord access
 
-Version 0.3.0 has no Discord sign-in and receives no Discord account, membership or role data. The planned optional beta access check would use Discord authorization to determine whether you belong to a particular server and hold an eligible role. Discord may return a member profile including identifiers, nickname and role IDs. The proposed check would use membership and roles solely to decide access. It would not need your messages, email, contacts or game credentials. See [Discord’s privacy policy](https://discord.com/privacy).
+Version 0.3.0 has no Discord sign-in and receives no Discord account, membership or role data. The separate 0.4.0 test uses ChatGPT Sites for private access. When you choose Verify with Discord, Alt-Picker requests Discord's guilds.members.read permission. This allows reading your membership in servers by ID. We query only WoW Forever. Discord receives the authorization request and provides a temporary code. Our server exchanges it for tokens and checks role IDs and membership screening status. The response can include a Discord ID, profile, nickname and other membership details. We do not request email, chat messages or game credentials.
 
-Before enabling this feature we will describe the actual data flow, service providers, session duration, retention, revocation and deletion options here. Updating this policy or visiting these pages does not authorize Discord access.
+The check runs on ChatGPT Sites using Cloudflare Workers. It uses your site-specific account identifier to bind the check to your signed-in account. A secure, HTTP-only cookie holds a signed check value for up to five minutes, replaced on success by a signed access result valid for up to five minutes. The test does not write Discord profiles, roles, codes or tokens to its database or application logs. It discards them after processing the request. Hosting providers may process request URLs, including transient authorization parameters, and technical logs under their own retention rules. See [Cloudflare’s privacy policy](https://www.cloudflare.com/privacypolicy/) and [Discord’s privacy policy](https://discord.com/privacy).
+
+Choose End test or clear this site's cookies to remove the local result. A new check requests current role information. Role changes or revoking authorization may leave an existing result valid until it expires. Remove Alt-Picker in Discord's User Settings under Authorized Apps to revoke its authorization. Closing the test does not revoke authorization at Discord.
 
 ## Questions, corrections and deletion
 
