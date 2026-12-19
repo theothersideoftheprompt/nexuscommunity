@@ -1,6 +1,6 @@
 # Alt Roulette Privacy Policy
 
-The Other Side of the Prompt · Effective December 19, 2026 · Player build 0.3.0 and private access test 0.4.0
+The Other Side of the Prompt · Effective December 19, 2026 · Player build 0.3.0 and private access tests 0.4.0 and 0.4.1
 
 ## Your settings and cards
 
@@ -20,11 +20,13 @@ The hosted page is delivered through ChatGPT Sites. The host may use cookies and
 
 ## Discord access
 
-Version 0.3.0 has no Discord sign-in and receives no Discord account, membership or role data. The separate 0.4.0 test uses ChatGPT Sites for private access. When you choose Verify with Discord, Alt-Picker requests Discord's guilds.members.read permission. This allows reading your membership in servers by ID. We query only WoW Forever. Discord receives the authorization request and provides a temporary code. Our server exchanges it for tokens and checks role IDs and membership screening status. The response can include a Discord ID, profile, nickname and other membership details. We do not request email, chat messages or game credentials.
+Version 0.3.0 has no Discord sign-in and receives no Discord account, membership or role data. The separate 0.4 series uses ChatGPT Sites for private access. When you choose Verify with Discord, Alt-Picker requests Discord's guilds.members.read permission. This allows reading your membership in servers by ID. We query only WoW Forever. Discord receives the authorization request and provides a temporary code. Our server exchanges it for tokens and checks role IDs and membership screening status. The response can include a Discord ID, profile, nickname and other membership details. We do not request email, chat messages or game credentials.
 
 The check runs on ChatGPT Sites using Cloudflare Workers. It uses your site-specific account identifier to bind the check to your signed-in account. A secure, HTTP-only cookie holds a signed check value for up to five minutes, replaced on success by a signed access result valid for up to five minutes. The test does not write Discord profiles, roles, codes or tokens to its database or application logs. It discards them after processing the request. Hosting providers may process request URLs, including transient authorization parameters, and technical logs under their own retention rules. See [Cloudflare’s privacy policy](https://www.cloudflare.com/privacypolicy/) and [Discord’s privacy policy](https://discord.com/privacy).
 
-Choose End test or clear this site's cookies to remove the local result. A new check requests current role information. Role changes or revoking authorization may leave an existing result valid until it expires. Remove Alt-Picker in Discord's User Settings under Authorized Apps to revoke its authorization. Closing the test does not revoke authorization at Discord.
+Version 0.4.1 serves the wheel, scripts and artwork only after the access check. While the wheel is open, it checks the signed cookie with this site every 30 seconds and when you return to the tab. This does not request your Discord profile again. As in 0.3.0, artwork requests may indicate a group of possible results. The private test uses a separate site address, so browser settings and picks do not transfer between versions. A new check is required after five minutes. Save cards before then as unsaved card details are lost on navigation.
+
+Choose End access (End test in 0.4.0) or clear this site's cookies to remove the local result. A new check requests current role information. Role changes or revoking authorization may leave an existing result valid until it expires. Remove Alt-Picker in Discord's User Settings under Authorized Apps to revoke its authorization. Closing the test does not revoke authorization at Discord.
 
 ## Questions, corrections and deletion
 
